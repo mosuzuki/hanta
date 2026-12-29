@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-29T16:26:15.736768+00:00",
-  "generated_at_jst": "2026-12-30 01:26 JST",
+  "generated_at": "2026-12-29T22:38:16.032911+00:00",
+  "generated_at_jst": "2026-12-30 07:38 JST",
   "status": "ok",
   "latest_items": [
     {
@@ -46,6 +46,17 @@
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYVBNLUlScGFKUW5aV3QxbGlsNEdlelFBX1ZrOWZEMF9GQlREeGp5UDVNNERDZkNxNTdSOVpfNUh4eDh1eFFfVS1QQ1ZadjQxNVEtQkNHVWtZeGlpMGw3TFRfcU9oZ0E0LXJDc1hrNXFYamVpZW04MGxJSExNaTBBXzhSd2wtd053TUswR2Y3TVEwYm9lUUgwUkZKZXkyQXIzLU4xRzd5WDVLRTg?oc=5",
       "snippet": "Passengers evacuate MV Hondius cruise ship following hantavirus outbreak PBS",
       "published": "Sun, 10 May 2026 07:00:00 GMT"
+    },
+    {
+      "id": "b8d5e41344855ca1",
+      "kind": "media",
+      "tier": 2,
+      "confidence": "reported",
+      "source": "Google News: \"hantavirus\" \"MV Hondius\"",
+      "title": "Hantavirus - timeline - European Centre for Disease Prevention and Control (ECDC)",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNU1B2ZnNsYzNKQWZabVlTR3FxY1FvaEtiLXhoQm1XRVpXUmh1Zm4tc002RG9lYWRSRHgtaldIUUxhVmVhTFU4Ung4OWh1LXd3Z1RtMTFkdnJ2T0Q4RkFBTFFIaFlMOUkydlJkQjFRR1ppUjcwRzJGR3laN0dhTUdDS09EUHFMM3VlcFMwcWdFZVRoMk1FYXB6bzZVYXgtd2s?oc=5",
+      "snippet": "Hantavirus - timeline European Centre for Disease Prevention and Control (ECDC)",
+      "published": "Mon, 07 Dec 2026 09:53:51 GMT"
     },
     {
       "id": "abf3ce4644e470c6",
@@ -147,17 +158,6 @@
       "published": "Sat, 16 May 2026 07:00:00 GMT"
     },
     {
-      "id": "c62f4ffedc2e8d22",
-      "kind": "media",
-      "tier": 2,
-      "confidence": "reported",
-      "source": "Google News: \"hantavirus\" \"MV Hondius\"",
-      "title": "Why Florida’s Choice of Surgeon General Matters Beyond Borders - Impakter",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNnhJVG5GQ1JPLTFLaUZ1NXBRUnBKLS1jOWdTMlp6RGl3Z3dpY1hab1p0YlJJeE9yQjlGNklFZDhMUjBMSDBVLW81MlE3WEpYWklDS2pZbnc0cUEtWVExMnJadjMzVXBCeEZlaVJRdlg0aGNKNTN5d01aaXZoWmZ2NDcyOG43c1FqQkxR?oc=5",
-      "snippet": "Why Florida’s Choice of Surgeon General Matters Beyond Borders Impakter",
-      "published": "Mon, 28 Dec 2026 17:44:05 GMT"
-    },
-    {
       "id": "c69dbdc7a3d38a9a",
       "kind": "media",
       "tier": 2,
@@ -224,15 +224,224 @@
       "published": "Wed, 13 May 2026 07:00:00 GMT"
     },
     {
-      "id": "40e94cd870b9d245",
+      "id": "a8802292e72067cf",
       "kind": "media",
       "tier": 2,
-      "confidence": "fetch-error",
+      "confidence": "reported",
       "source": "Google News: \"Andes virus\" \"MV Hondius\"",
-      "title": "Fetch failed: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Andes+virus%22+%22MV+Hondius%22&hl=en-US&gl=US&ceid=US:en",
-      "url": "https://news.google.com/rss/search?q=%22Andes+virus%22+%22MV+Hondius%22&hl=en-US&gl=US&ceid=US:en",
-      "snippet": "",
-      "published": "2026-12-30 01:26 JST"
+      "title": "Death on the high seas: scientists unravel how hantavirus spread aboard the MV Hondius - Gavi, the Vaccine Alliance",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQblZTM00wSDI1V281Z2tDOHA2OGxuaC1OX254WjZ5WU00RDVnalRpa0VUd1ZtNWxvdEQyeldWV1JQYVRENlVGeF9PaWZWNWwwVHVIU19VXzRfYXNrdjBjRkFDeWF6d0dOZHlScHNyT2dlY2QxV2ZFVWhPa3BRSnljQ1RnMXJYV1NpcElNektwLTZTTmQzQXVUNXNXclR0ZmctbWJOYlljd3FLSHRR?oc=5",
+      "snippet": "Death on the high seas: scientists unravel how hantavirus spread aboard the MV Hondius Gavi, the Vaccine Alliance",
+      "published": "Fri, 20 Nov 2026 08:00:00 GMT"
+    },
+    {
+      "id": "02a395d727476647",
+      "kind": "media",
+      "tier": 2,
+      "confidence": "reported",
+      "source": "Google News: \"Andes virus\" \"MV Hondius\"",
+      "title": "Andes virus on the MV Hondius cruise ship: what we know about this rare and potentially fatal hantavirus - Institut Pasteur",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNbFdnbE5yb09QMzlWNGl6b2tfVC1rcksxbU40R2UyZkR1UkRHMG8zR19POUlmWGt4STdZckwxRlVhM003S1lvN1NXaWJFMXdJRGNyTnpjT2NQb1gwZW1CVVhVTzhUUkM5Y3loTXhsTGx3QThQTlZoY3F1NU9wdnZnQXpiVkpXWGRiSWJVWF9LOUlEcFVtbklnbmNrNi14d0thRVdKNEdKNFpLSTVxWnEyQlJUOS1ITGxWb3FHeTJUalJkRXJYazc2dHlTQTU3RThUaXBnZGl0NXkxajQ?oc=5",
+      "snippet": "Andes virus on the MV Hondius cruise ship: what we know about this rare and potentially fatal hantavirus Institut Pasteur",
+      "published": "Fri, 22 May 2026 07:00:00 GMT"
+    },
+    {
+      "id": "7e71483408c59276",
+      "kind": "media",
+      "tier": 2,
+      "confidence": "reported",
+      "source": "Google News: \"Andes virus\" \"MV Hondius\"",
+      "title": "Molecular evolutionary analysis of the current MV Hondius Andes virus outbreak - Virological",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUkcySjdObVVKc25aQU5FdjdtRktGTzNITzBkcXRHdkFWbVBwYnpiLUIxUldjVEZ3eDNZOTNEMzZIVGlnV0Jia0g1UjI1RTVwWTJGazVEVnA1N0dpWW1oeEpwR3RxczdETEl6WmZtSjJEWDNkaXhrOHlnbU4tNHVTX0locVJMek9jek5acG9vSF9zRVpreGZ3N214TThqVnBlelhodUZONGU2dm1yVnc?oc=5",
+      "snippet": "Molecular evolutionary analysis of the current MV Hondius Andes virus outbreak Virological",
+      "published": "Thu, 21 May 2026 07:00:00 GMT"
+    },
+    {
+      "id": "130ea30e730ecb5a",
+      "kind": "media",
+      "tier": 2,
+      "confidence": "reported",
+      "source": "Google News: \"Andes virus\" \"MV Hondius\"",
+      "title": "How Andes virus super-spreaders reveal the risk behind the MV Hondius hantavirus cluster - News-Medical",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQajZqWkdFa1RKT3hoY29hY3JqRk9BVzZJbWdjanlXSEU1cW44WEVjTFZjLTNraWQ2czhaSnJjNEFqVUlwX192MTdPdFlsZmtTYThoUW9CcGgxM3B5MExEbWxOaE5XX2tXNUh5TzFuSm5BYlZoVmxrOHFFc1JmdEZWNGs0OVVhd0xrbDQ5bGpRY0VyTE53MlV1QVZNR2YwTWhkVmM3b2ZxVEJheUFtNllxQkpCTnBPZTJHYk5Qbm5TNnR0SDJxLVRQRWRRZzlndnJ3aXc?oc=5",
+      "snippet": "How Andes virus super-spreaders reveal the risk behind the MV Hondius hantavirus cluster News-Medical",
+      "published": "Thu, 14 May 2026 07:00:00 GMT"
+    },
+    {
+      "id": "8b1e327aecb1cf91",
+      "kind": "media",
+      "tier": 2,
+      "confidence": "reported",
+      "source": "Google News: \"Andes virus\" \"MV Hondius\"",
+      "title": "Two Studies Reveal How Andes Virus Spread Aboard Cruise Ship and Trace Its Genetic History to Patagonia - Mount Sinai",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPcWRwa2kyMDZ1S05Xc01nTVZHX21mSUNObVJXYUJfZFNQazFGQlAzNWZ1YXNvS3VlTTcyWUZEX2RUb2d0NnVYQjFyNGx0UkdmRUc4TDVpQ0hMcTd3XzItZGFZZUVIZkRWdEhnemM1S2ZfWU9jMTdscUE5aG5KUDhEQnIwYW1feWFpSjA1U0t6YllpOEVBYzR1aWZNaW56c0pLUThUNmdvVWpBc2FLdWhwVm5JS3oweU9QMmRUeTJMOEVnUnlLYnRlLXRrQTFud2cyVUU1OFFtWG9YaWRaNkpJMXJtSUk?oc=5",
+      "snippet": "Two Studies Reveal How Andes Virus Spread Aboard Cruise Ship and Trace Its Genetic History to Patagonia Mount Sinai",
+      "published": "Thu, 12 Nov 2026 08:00:00 GMT"
+    },
+    {
+      "id": "fadb2949cc6deac2",
+      "kind": "media",
+      "tier": 2,
+      "confidence": "reported",
+      "source": "Google News: \"Andes virus\" \"MV Hondius\"",
+      "title": "Updates on Andes virus (hantavirus) outbreak on the cruise ship MV Hondius - Government.nl",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNLXlKZWxwMzV1YXpxRXV3dWFLUUhlSlhkZFV5aXVhb3NBUlRhSmxUQ0tINW5xVW9OUE9EamhFRGpGdXdCMThXNTJPUWI0bnpfUDlZMW1teUhQM2JYMXpGZENMVjA3TVkxZUtSMlpyMkhvQ0VGa2JYeEE3MVhkZnhaYUdLamJuZFoxUGVVcW1ueURxV21PRkg3WHA0ZFZ6allOaWhNRVN3alhvTzVjQ3ZiQ2lNci1vUEdKMkpHTWhXTE40T3BUY3RMQVYzU1BWSFo3U284?oc=5",
+      "snippet": "Updates on Andes virus (hantavirus) outbreak on the cruise ship MV Hondius Government.nl",
+      "published": "Tue, 12 May 2026 07:00:00 GMT"
+    },
+    {
+      "id": "6dc87b636d9ae955",
+      "kind": "media",
+      "tier": 2,
+      "confidence": "reported",
+      "source": "Google News: \"Andes virus\" \"MV Hondius\"",
+      "title": "How did the cruise ship hantavirus outbreak start? Scientists are investigating new scenarios - Science | AAAS",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOemJtTTFqM3JONmktSzlRV1drOVoxaG9oZG45Y1MydXdUYm1WUjdaMXQxeWZOLW9tNjlMWXRmd1ZYQ05hU1VTUzVOSXY2Y0xNV2VQSnZjTTNVNElPVkUya0ZKTWZPOE5wUVV0NGY5WDJlSGZ0Zk1KNmRxYzRkeXZ5dG11VEtoOVktdkl2Sm1LVjZiRzFrNkFodXoyMFplZEhnR0l2N2dUWXdGeVRUUlRQclhuNjdLLU81anc?oc=5",
+      "snippet": "How did the cruise ship hantavirus outbreak start? Scientists are investigating new scenarios Science | AAAS",
+      "published": "Thu, 11 Jun 2026 07:00:00 GMT"
+    },
+    {
+      "id": "02d88e1f9e4daca6",
+      "kind": "media",
+      "tier": 2,
+      "confidence": "reported",
+      "source": "Google News: \"Andes virus\" \"MV Hondius\"",
+      "title": "2026 Multi-country Andes Strain Hantavirus Outbreak Associated with a Cruise Ship - KDHE, KS (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5GTER5Q0RUVU9HclFnUmVrMnFNZkxMR2lNS0VXekpyWFU4cFZNUVVIa0RwY2JjbS1jY0JodlFwT2VjeXB6NE0wMHotYVpXXzJROXNkQV9JblVfLW1EbGdTNg?oc=5",
+      "snippet": "2026 Multi-country Andes Strain Hantavirus Outbreak Associated with a Cruise Ship KDHE, KS (.gov)",
+      "published": "Wed, 13 May 2026 07:00:00 GMT"
+    },
+    {
+      "id": "bc08faaadee4b49f",
+      "kind": "media",
+      "tier": 2,
+      "confidence": "reported",
+      "source": "Google News: \"Andes virus\" \"MV Hondius\"",
+      "title": "Hantavirus on Board the M/V Hondius: Human-to-Human Transmission Confirmed | Newswise - Newswise",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVEtBakx0UTlQUDBjUzd1d1pDelFCQnluUk5SQzViN3pvbUdLaE9oc0t3WGhfVkh5SUJSd2lPUXZkNmYxN0lja0FzU01qMDVnOXZ2SDdjUVFGczNubFBaZ2RFTHZRYVlNR0lFNHFhYk1ha2cwWnlvdVM3M2plZ1pvNkJmSVVqSkxqcmxTM205dVBCWTBtTENwTm9fYWN2NmIzeTVlWXhHbFpmQdIBqgFBVV95cUxQVEtBakx0UTlQUDBjUzd1d1pDelFCQnluUk5SQzViN3pvbUdLaE9oc0t3WGhfVkh5SUJSd2lPUXZkNmYxN0lja0FzU01qMDVnOXZ2SDdjUVFGczNubFBaZ2RFTHZRYVlNR0lFNHFhYk1ha2cwWnlvdVM3M2plZ1pvNkJmSVVqSkxqcmxTM205dVBCWTBtTENwTm9fYWN2NmIzeTVlWXhHbFpmQQ?oc=5",
+      "snippet": "Hantavirus on Board the M/V Hondius: Human-to-Human Transmission Confirmed | Newswise Newswise",
+      "published": "Fri, 13 Nov 2026 08:00:00 GMT"
+    },
+    {
+      "id": "ddb7d85c04295045",
+      "kind": "media",
+      "tier": 2,
+      "confidence": "reported",
+      "source": "Google News: \"Andes virus\" \"MV Hondius\"",
+      "title": "Hantavirus outbreak reduced to 10 cases as ship passengers return to home countries - CIDRAP",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcEdKeXJKbUI1RVRQYURod2k2U3ZackRXTnAzQUdjSTR1d1ZQcExWZ3NCdmNaaEpqRENkMEx0WE5VS3RtMWMySjJRRjR5dW5KWU1CVnFhUmF6SWo3Ti0wVGFhRG1TUnc4RkRqOGtyYWtWN053RTVSMklpN2p2eUhQOUMyZXc4eTNXcWZORTBLMjBlMW45Q0NxRWtNaGRhUGJubHRXaHJhdDdKMUtYV1JQelJn?oc=5",
+      "snippet": "Hantavirus outbreak reduced to 10 cases as ship passengers return to home countries CIDRAP",
+      "published": "Fri, 15 May 2026 07:00:00 GMT"
+    },
+    {
+      "id": "3a170d0af79791b1",
+      "kind": "media",
+      "tier": 2,
+      "confidence": "reported",
+      "source": "Google News: \"Andes virus\" \"MV Hondius\"",
+      "title": "Twenty-one countries launch coordinated Andes virus research initiative following hantavirus outbreak - World Health Organization (WHO)",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPY281cWdWVUZzY1JnRlBsWi16Q2VoRkdLUm9wV29DQUxLM0MtTzg0WjFlVEctdHZKOTFKWDViUDFhVDFsWk9zQm5oM3QwMkhnZ3d1emJYMlJla1NIM2JsZW1ldWJlYjUzbF9kMWkzMVFUaXBrREc1bzNHa21CRFJIQVVrYk85QzI5bUtyb1I2eVZ1eVRNWkh5d1pTcXNzQ2c4Zmo4T3RZVDkzVGMxZExRNjJyVGRwY3FmaGszMElxcDJQd1RyUVctcUFkblBHREswS1RMeVNSMC1KUQ?oc=5",
+      "snippet": "Twenty-one countries launch coordinated Andes virus research initiative following hantavirus outbreak World Health Organization (WHO)",
+      "published": "Fri, 12 Jun 2026 07:00:00 GMT"
+    },
+    {
+      "id": "ecb479265e0c2011",
+      "kind": "media",
+      "tier": 2,
+      "confidence": "reported",
+      "source": "Google News: \"Andes virus\" \"MV Hondius\"",
+      "title": "Hantavirus questions grow in the wake of a cruise ship outbreak - Science News",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB3ZEU2LTUtYmdSV1FmQ1p5XzNrSWcwakFNU2FDeW0yRTExYmR1WkUyRlI1MlJFLTl1c28zc3BhOHJnUmRqQzBPWkl0YlMtdXVmVDRpaGd5cGpYZ0VxSWhUaEdmdkxfMHp1WDBIb0R4ZWVsN1VJYVhKc0F4SVNsdw?oc=5",
+      "snippet": "Hantavirus questions grow in the wake of a cruise ship outbreak Science News",
+      "published": "Wed, 13 May 2026 07:00:00 GMT"
+    },
+    {
+      "id": "a99bea2572b80417",
+      "kind": "media",
+      "tier": 2,
+      "confidence": "reported",
+      "source": "Google News: \"Andes virus\" \"MV Hondius\"",
+      "title": "Hantavirus Cruise Ship Outbreak: What We Know So Far - The Scientist",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQaWFvSkkyVV9IV2R0NEg3UGtkN1RlX1hJRURmaXZFa29UaEoxSDNGQzAtOG5aY1M5eDNfVGpOdDhWclRXZ296MjJJMFJITlFWTXk3NU9EZlNoMUdoNVd4MHg3WTRNNHkySXNiWVF2OXREa3hLUTdmZlNkdnVDVTNiR3p2ZGhZVGItalpmVW9zRHg?oc=5",
+      "snippet": "Hantavirus Cruise Ship Outbreak: What We Know So Far The Scientist",
+      "published": "Tue, 12 May 2026 07:00:00 GMT"
+    },
+    {
+      "id": "cad2e1ab0dec32be",
+      "kind": "media",
+      "tier": 2,
+      "confidence": "reported",
+      "source": "Google News: \"Andes virus\" \"MV Hondius\"",
+      "title": "The Public Health Response to Hantavirus: Key Actions, Perspectives, and Takeaways - Association of State and Territorial Health Officials | ASTHO",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQc3dIZTZQNS1WYU1mdWFBM3JVcHVtZjkydThtdmR6NF9SckMxeVl5UHVNWFdtOUZOdVdIQWlfUWx1OE1GYlRLa29mQU1RRk8zR0duTklSMHVBZkNQSVZtQll2MU42Z3hEZmhKdmx2OU43TGVNM3RWZG1CRFU3MDliZUJCQ0JjRm1QSGJESjZUbmFYSmlxSUJLVnI0Y3B2VDQ?oc=5",
+      "snippet": "The Public Health Response to Hantavirus: Key Actions, Perspectives, and Takeaways Association of State and Territorial Health Officials | ASTHO",
+      "published": "Fri, 15 May 2026 07:00:00 GMT"
+    },
+    {
+      "id": "e39b36aaee5032a3",
+      "kind": "media",
+      "tier": 2,
+      "confidence": "reported",
+      "source": "Google News: \"Andes virus\" \"MV Hondius\"",
+      "title": "How easily does the Andes hantavirus spread? What to know after cruise ship outbreak - NBC News",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOc0tlcG9TaTlUUlBUR2dkRFI4U3JPejhXWkZRbEZhMzRVV1Q0NFE5bGtaWWpyUUx5UzFrdF9WbzdTamNINW1XNG1lQmNTNEkyMXlNT3ItcTJoRFlkRndJalNiZnJEbmtOWF95N0IzTUUtSGdFa24xWnZDUkVGSHZZT054U1VWOFlaOGpnaWlwdUx3SDNTVHFuV0YwbVlFTlpHNndiTkdlVWwyQQ?oc=5",
+      "snippet": "How easily does the Andes hantavirus spread? What to know after cruise ship outbreak NBC News",
+      "published": "Tue, 12 May 2026 07:00:00 GMT"
+    },
+    {
+      "id": "bc8b5d1dd5493079",
+      "kind": "media",
+      "tier": 2,
+      "confidence": "reported",
+      "source": "Google News: \"Andes virus\" \"MV Hondius\"",
+      "title": "Hantavirus Outbreak Among Passengers on Cruise Ship - CDPH (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPa241cFlXeDRZV1VmTXR1Y3pFNF9vMnFUOFJDMWZrREEyb2dlYXdtR2NuSF95LUdxM2JVTm1VTlV4emxlWElXMUVZb0ZwdWRFeFE2dnN1enp4QjJKUEgzOXFVa2hoMFpnelBwMWFnaU9PX2tWbF9ZN21UbGlhcnhKdjkwNVZ2UEhHN3UxVXRna2tKQQ?oc=5",
+      "snippet": "Hantavirus Outbreak Among Passengers on Cruise Ship CDPH (.gov)",
+      "published": "Mon, 11 May 2026 07:00:00 GMT"
+    },
+    {
+      "id": "e1e24fb0431ef028",
+      "kind": "media",
+      "tier": 2,
+      "confidence": "reported",
+      "source": "Google News: \"Andes virus\" \"MV Hondius\"",
+      "title": "International Response to 2026 Andes Virus Outbreak on Cruise Ship Highlights the Value of Cross-Border Scientific Networks, According to Newly Published Article - Mount Sinai",
+      "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxNN1d4ZDhCQlJSbWJxejljS1VrSFk4dUtNTTFKODR5a2pFcGdVZFgwWnpmLWlQUmVrVGVNVzVZN1M4VkUxSkJZWXFhSy1pS2VZZTRPZm50ZXNoSVdjWGMxY21Pb3F5VDVYc3NwcERzbVRRM2preDZBSzVyRUhpQUpVWnVidkVWVDVvNUNiRElmLXFPWXVmSnRhRnJGeWJGeFIzeUZ2ZEd5c1JoUUhvQkQtMFk2TkI0ZWktdUhrX2hnNF9idnYyLVlmbVpQSXlYQkJQRkVLdEVSdmgyZ1JzcUxHeElWcUd0TTZaNklPY2ZaaFB5NWwyMEQtdlNBS0VqN01Sb09JdUE5MHlFdHQyZ3VKaktMUXFrUWVaX3FSNkU5UWczNGg0QlVJSE5KUEpaYXNO?oc=5",
+      "snippet": "International Response to 2026 Andes Virus Outbreak on Cruise Ship Highlights the Value of Cross-Border Scientific Networks, According to Newly Published Article Mount Sinai",
+      "published": "Sat, 22 Aug 2026 07:00:00 GMT"
+    },
+    {
+      "id": "f690e2e1f511485f",
+      "kind": "media",
+      "tier": 2,
+      "confidence": "reported",
+      "source": "Google News: \"Andes virus\" \"MV Hondius\"",
+      "title": "Andes virus cases on MV Hondius highlight hidden risks of confined travel - News-Medical",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUUREbmkwTUxfTGhRY0VNZVpKN1J2SUF2M1I1aFdhNHR1SlhFeHdmNnQzWWw1REwxMVJpd20tZUNTaUtsN1RMUk5nR053c3NwN0NVaHlDZGp3MUtBeGJvRFhTZ2U1bjN0Y0RILV9FaGFicmU3c3VrOTctVTVaQXdFYnQxUmtOOEVaenNodDhLMjh6UTZWM19hTXJLUnVWdTdVQ3NxRlk1bUw5YUFadGRSS1BLTmpJOE43MEo1TXJB?oc=5",
+      "snippet": "Andes virus cases on MV Hondius highlight hidden risks of confined travel News-Medical",
+      "published": "Tue, 23 Jun 2026 07:00:00 GMT"
+    },
+    {
+      "id": "7bda96c9a2ebfa40",
+      "kind": "media",
+      "tier": 2,
+      "confidence": "reported",
+      "source": "Google News: \"Andes virus\" \"MV Hondius\"",
+      "title": "Hantavirus Cruise Ship Outbreak Over, WHO Says - Forbes",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPLWFQWGRFX3IyOVMzQ3pBZDVQRnNpOTl0LTFmdzdXQTR6aDdCU3JFbl9sMWt0UExuM1hYZU1RNmxES3UzZ1UzSnpucjl4ZXlxQldOUk41YV8wYTVwWnVnMXNqR1dRUURtQlhuVEs2X3hGbjE2WEtYWmh3MHRXQXpMYXNTN2Y4T3ZJMU5KdVp1M25QZ21pYVY4bzlwTnFCOVFFNzNWTk5tX1ZtQXgxTVNDLVI5MkxtREM3X2JBdGJBbTg4OHAt?oc=5",
+      "snippet": "Hantavirus Cruise Ship Outbreak Over, WHO Says Forbes",
+      "published": "Thu, 02 Jul 2026 07:00:00 GMT"
+    },
+    {
+      "id": "64f3f989a5f78f3a",
+      "kind": "media",
+      "tier": 2,
+      "confidence": "reported",
+      "source": "Google News: \"Andes virus\" \"MV Hondius\"",
+      "title": "Operator of hantavirus-hit ship will say by week's end when the vessel will resume cruises - PBS",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPckJvQXVSSEVOeVlBdXdnZ3dzb1lUVlNJYnRhTlZscU1GWU5GMUlZOWVpUWd1Z2ViM2M0VWxHUTF4UzR5UjFSVHVBejhFSFdILTZZQ1J5RXRXUkIyZXV3MXgteVdUMnY5M195eHJXVXRXLVl0WWxqeGdWZTU5bXBxbEFaeE9FM1h2bVZyTnhMTnBEeFdNd1Q3X090eGhoTlpKNHJyTW5BRzdPVzVSNDFZQ3RxSFBfU3BqalZQQXlCUzE0Z2s?oc=5",
+      "snippet": "Operator of hantavirus-hit ship will say by week's end when the vessel will resume cruises PBS",
+      "published": "Wed, 13 May 2026 07:00:00 GMT"
     },
     {
       "id": "1a55a051b0d01761",
@@ -279,17 +488,6 @@
       "published": "Sun, 10 May 2026 07:00:00 GMT"
     },
     {
-      "id": "fa38d337e42ce8a0",
-      "kind": "media",
-      "tier": 2,
-      "confidence": "reported",
-      "source": "Google News: \"hantavirus\" \"cruise ship\" \"MV Hondius\"",
-      "title": "Andes Hantavirus Outbreak on a Cruise Ship, 2026 - NEJM",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4xSzJQdm1QOTNvVXFfckdGcGNwU1p1cmFHb1FQR0RzSVFpRVFjTVo5ckI3UkxVWktmTHJTRmEzQVZISV9wa0o5c3ZNMW01MlJPSmVsTHRTUVd0VkRIUU04?oc=5",
-      "snippet": "Andes Hantavirus Outbreak on a Cruise Ship, 2026 NEJM",
-      "published": "Wed, 20 May 2026 07:00:00 GMT"
-    },
-    {
       "id": "e7ad5df53adaf8b0",
       "kind": "media",
       "tier": 2,
@@ -301,15 +499,15 @@
       "published": "Mon, 07 Dec 2026 09:53:51 GMT"
     },
     {
-      "id": "21ac1ef4500a231d",
+      "id": "fa38d337e42ce8a0",
       "kind": "media",
       "tier": 2,
       "confidence": "reported",
       "source": "Google News: \"hantavirus\" \"cruise ship\" \"MV Hondius\"",
-      "title": "Why Florida’s Choice of Surgeon General Matters Beyond Borders - Impakter",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNnhJVG5GQ1JPLTFLaUZ1NXBRUnBKLS1jOWdTMlp6RGl3Z3dpY1hab1p0YlJJeE9yQjlGNklFZDhMUjBMSDBVLW81MlE3WEpYWklDS2pZbnc0cUEtWVExMnJadjMzVXBCeEZlaVJRdlg0aGNKNTN5d01aaXZoWmZ2NDcyOG43c1FqQkxR?oc=5",
-      "snippet": "Why Florida’s Choice of Surgeon General Matters Beyond Borders Impakter",
-      "published": "Mon, 28 Dec 2026 17:44:05 GMT"
+      "title": "Andes Hantavirus Outbreak on a Cruise Ship, 2026 - NEJM",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4xSzJQdm1QOTNvVXFfckdGcGNwU1p1cmFHb1FQR0RzSVFpRVFjTVo5ckI3UkxVWktmTHJTRmEzQVZISV9wa0o5c3ZNMW01MlJPSmVsTHRTUVd0VkRIUU04?oc=5",
+      "snippet": "Andes Hantavirus Outbreak on a Cruise Ship, 2026 NEJM",
+      "published": "Wed, 20 May 2026 07:00:00 GMT"
     },
     {
       "id": "39de429fd4b9eab6",
@@ -345,6 +543,17 @@
       "published": "Sat, 09 May 2026 07:00:00 GMT"
     },
     {
+      "id": "53a29df36ffd26ea",
+      "kind": "media",
+      "tier": 2,
+      "confidence": "reported",
+      "source": "Google News: \"hantavirus\" \"cruise ship\" \"MV Hondius\"",
+      "title": "Hantavirus Cruise Outbreak: No Detected Spread, Low Risk to Contacts - Forbes",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZ3Z6UkI2bXU2a3BXN2d2emxyYUI5ZUNIM2VZcVVBR0tYT1d5d3lRSWJZc3EtTkwtaHE3VHcwZ1lnak8wdlgtRGNrSzltVWtlc1hQMkx5QlNoWE1oRGEzdlE2ek84eW1LQmg5RXgyZ3l4ejNiRE5mQnQ3NDNNNm1zSmlaR3dkRjJQRktIVXdsVmNvc01sWnRSMVQtSXRfdFR1MXdURzVaRWRnS0tnU05PaDBoUDRBY184ZjhFaVVB?oc=5",
+      "snippet": "Hantavirus Cruise Outbreak: No Detected Spread, Low Risk to Contacts Forbes",
+      "published": "Mon, 09 Nov 2026 08:00:00 GMT"
+    },
+    {
       "id": "44d6880f19b40583",
       "kind": "media",
       "tier": 2,
@@ -378,17 +587,6 @@
       "published": "Sat, 09 May 2026 07:00:00 GMT"
     },
     {
-      "id": "53a29df36ffd26ea",
-      "kind": "media",
-      "tier": 2,
-      "confidence": "reported",
-      "source": "Google News: \"hantavirus\" \"cruise ship\" \"MV Hondius\"",
-      "title": "Hantavirus Cruise Outbreak: No Detected Spread, Low Risk to Contacts - Forbes",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZ3Z6UkI2bXU2a3BXN2d2emxyYUI5ZUNIM2VZcVVBR0tYT1d5d3lRSWJZc3EtTkwtaHE3VHcwZ1lnak8wdlgtRGNrSzltVWtlc1hQMkx5QlNoWE1oRGEzdlE2ek84eW1LQmg5RXgyZ3l4ejNiRE5mQnQ3NDNNNm1zSmlaR3dkRjJQRktIVXdsVmNvc01sWnRSMVQtSXRfdFR1MXdURzVaRWRnS0tnU05PaDBoUDRBY184ZjhFaVVB?oc=5",
-      "snippet": "Hantavirus Cruise Outbreak: No Detected Spread, Low Risk to Contacts Forbes",
-      "published": "Mon, 09 Nov 2026 08:00:00 GMT"
-    },
-    {
       "id": "a696f38ea2bb4d4f",
       "kind": "media",
       "tier": 2,
@@ -398,6 +596,17 @@
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcEdKeXJKbUI1RVRQYURod2k2U3ZackRXTnAzQUdjSTR1d1ZQcExWZ3NCdmNaaEpqRENkMEx0WE5VS3RtMWMySjJRRjR5dW5KWU1CVnFhUmF6SWo3Ti0wVGFhRG1TUnc4RkRqOGtyYWtWN053RTVSMklpN2p2eUhQOUMyZXc4eTNXcWZORTBLMjBlMW45Q0NxRWtNaGRhUGJubHRXaHJhdDdKMUtYV1JQelJn?oc=5",
       "snippet": "Hantavirus outbreak reduced to 10 cases as ship passengers return to home countries CIDRAP",
       "published": "Fri, 15 May 2026 07:00:00 GMT"
+    },
+    {
+      "id": "0ceb764778454759",
+      "kind": "media",
+      "tier": 2,
+      "confidence": "reported",
+      "source": "Google News: \"hantavirus\" \"cruise ship\" \"MV Hondius\"",
+      "title": "Hantavirus Patients Land in Amsterdam With More Cruise Ship Evacuations Planned - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5fWm5ya2s4bXFVRWVLWU4zVFl3aHI3VmExeFBlb1d1VFNYZ29SY3h2bWFvcGNaOTZJeFRoUVZyVUFKQVA2Mjh6Q1Ffb0F3WGkyN1o1MFlldkx2UzQtTFVWSURmdC1WakVSeF93YzJ6QndyUUVoLTBZ?oc=5",
+      "snippet": "Hantavirus Patients Land in Amsterdam With More Cruise Ship Evacuations Planned The New York Times",
+      "published": "Wed, 06 May 2026 07:00:00 GMT"
     },
     {
       "id": "c9774e2e245dfbc4",
@@ -433,26 +642,26 @@
       "published": "Fri, 08 May 2026 07:00:00 GMT"
     },
     {
-      "id": "8d1ca409edf36d0a",
+      "id": "21ac1ef4500a231d",
       "kind": "media",
       "tier": 2,
       "confidence": "reported",
       "source": "Google News: \"hantavirus\" \"cruise ship\" \"MV Hondius\"",
-      "title": "Where did the hantavirus outbreak start, and where has it spread? - Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcmI4d0lyVkVqLU5NR0VZd0pRMzlMTDR6U2hMVUp6LXdlY2dZM3BUbnBIU0dzV3UtWl8wM2tXRFR0aGdNajRPaUczUGhZSlk3SXFEZFRtT3Z5UnRNeFdFZzVvaHJubjR0UDRicGFzVENSOTVsTnd3VkNxZXkxRE05TUhKdldIS0pvd3k2Skhzc3kzV0JQUlhZa1VBc2Qyd3Ffdkc4NWJCRdIBrAFBVV95cUxOdjk1enFUNVd3VUc1R01NeHQtXzBaX05STG5UTW80VUYtc2piMTB4WUF6Z3Uwb0tWdFppbHU4RlFKZ0NVRWFfYVBBbjZZbFYtV0xEWHVyVDcyOXlGdEUtOHpfTXIxSVI3dEI0OWVZOTZXTjlDaVJ0YW8tOUFUenJuT2NNaWw1dG8wakhzSUpHcFp3X1hwY1FtRGxyYkpXaDNmUHlnM0RHanM1UTh1?oc=5",
-      "snippet": "Where did the hantavirus outbreak start, and where has it spread? Al Jazeera",
-      "published": "Mon, 11 May 2026 07:00:00 GMT"
+      "title": "Why Florida’s Choice of Surgeon General Matters Beyond Borders - Impakter",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNnhJVG5GQ1JPLTFLaUZ1NXBRUnBKLS1jOWdTMlp6RGl3Z3dpY1hab1p0YlJJeE9yQjlGNklFZDhMUjBMSDBVLW81MlE3WEpYWklDS2pZbnc0cUEtWVExMnJadjMzVXBCeEZlaVJRdlg0aGNKNTN5d01aaXZoWmZ2NDcyOG43c1FqQkxR?oc=5",
+      "snippet": "Why Florida’s Choice of Surgeon General Matters Beyond Borders Impakter",
+      "published": "Mon, 28 Dec 2026 17:44:05 GMT"
     },
     {
-      "id": "13045fbff4b9eaeb",
+      "id": "19e3908ca1c4118c",
       "kind": "media",
       "tier": 2,
       "confidence": "reported",
       "source": "Google News: \"hantavirus\" \"cruise ship\" \"MV Hondius\"",
-      "title": "How Industry Can Help Prevent the Next Cruise Ship Outbreak - Think Global Health",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQi04eWE5bjBvQ1pUNEQwQ25tYjF4NG9nemQ1bXNhUWt4bVFzNHByR3JLSGw0cl8yYk5HSkV2T0x0RjhvcFphV19OYUczdjZoN01iblVjcGlVSjM2NS00d0owZWJnbnIwRGtoalU5NlhtcE54SklZWnlNUy1RSVJTbWM3R2NJaGplUWNUcU9TNEROZHNDa29UaWhNNVo0V09kWUg0?oc=5",
-      "snippet": "How Industry Can Help Prevent the Next Cruise Ship Outbreak Think Global Health",
-      "published": "Thu, 09 Jul 2026 07:00:00 GMT"
+      "title": "Before Hantavirus Outbreak, This Cruise Attracted ‘a Different Type of Traveler’ - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9CWnh1WDk1T3ZBbExFc2g1Xy1nWU51YlVTS3ZDb1NYUlZUVDVWNE9DUkdvN0VkVWdmZUp6MDZ0b0hRUlQ4Rlo4YkxYQUhzR3Y0Y2lHb193Zmp0WXFBM1B1S04zaHJJMzZiNjFvUzVJVzBUdWF2bk5nMjJnbDlrUVE?oc=5",
+      "snippet": "Before Hantavirus Outbreak, This Cruise Attracted ‘a Different Type of Traveler’ The New York Times",
+      "published": "Fri, 08 May 2026 07:00:00 GMT"
     },
     {
       "id": "4f73552bad5f3c96",
@@ -499,17 +708,6 @@
       "published": "Thu, 14 May 2026 07:00:00 GMT"
     },
     {
-      "id": "dfd12a6747624660",
-      "kind": "media",
-      "tier": 2,
-      "confidence": "reported",
-      "source": "Google News: \"Andes hantavirus\" \"cruise ship\"",
-      "title": "Andes hantavirus on a cruise ship, 2026 - CIDRAP",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOT1NEU2laM25sdWRRZFp1QVU5dG9RTXI0ZUUwMURaZlZUOC1WaGRIVERpQ2dwNFJYVDZBeTFxaU82dG4yOEphWWRfVFRHbmN5STF6RWlocUJ1N2tIckFWRWtVbmh4ZFVNejdxeE5hU21EcDdGdzFpMkFCajBVMGZSWlQ4dWJuVDRIRDhwQll6eENhTFRCTS1xX2YzWUxmeEw5Wmk2dw?oc=5",
-      "snippet": "Andes hantavirus on a cruise ship, 2026 CIDRAP",
-      "published": "Wed, 20 May 2026 07:00:00 GMT"
-    },
-    {
       "id": "c67ee7e82279ab86",
       "kind": "media",
       "tier": 2,
@@ -519,6 +717,28 @@
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBjc2oyVG1YRUcyNVUwTkRhbTlTR2dhOXZza0gyWm00WjBldDNIdEFKZnQ0S0wzeUNxOTR3TXRPQmo4OUZYdkVHbkpRcm1fNWJsVzlRLWRwWXVZVmM2c0xv?oc=5",
       "snippet": "Andes hantavirus – A primer Nature",
       "published": "Fri, 05 Jun 2026 07:00:00 GMT"
+    },
+    {
+      "id": "7f5918f3e3de41dc",
+      "kind": "media",
+      "tier": 2,
+      "confidence": "reported",
+      "source": "Google News: \"Andes hantavirus\" \"cruise ship\"",
+      "title": "Hantavirus - timeline - European Centre for Disease Prevention and Control (ECDC)",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNU1B2ZnNsYzNKQWZabVlTR3FxY1FvaEtiLXhoQm1XRVpXUmh1Zm4tc002RG9lYWRSRHgtaldIUUxhVmVhTFU4Ung4OWh1LXd3Z1RtMTFkdnJ2T0Q4RkFBTFFIaFlMOUkydlJkQjFRR1ppUjcwRzJGR3laN0dhTUdDS09EUHFMM3VlcFMwcWdFZVRoMk1FYXB6bzZVYXgtd2s?oc=5",
+      "snippet": "Hantavirus - timeline European Centre for Disease Prevention and Control (ECDC)",
+      "published": "Mon, 07 Dec 2026 09:53:51 GMT"
+    },
+    {
+      "id": "dfd12a6747624660",
+      "kind": "media",
+      "tier": 2,
+      "confidence": "reported",
+      "source": "Google News: \"Andes hantavirus\" \"cruise ship\"",
+      "title": "Andes hantavirus on a cruise ship, 2026 - CIDRAP",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOT1NEU2laM25sdWRRZFp1QVU5dG9RTXI0ZUUwMURaZlZUOC1WaGRIVERpQ2dwNFJYVDZBeTFxaU82dG4yOEphWWRfVFRHbmN5STF6RWlocUJ1N2tIckFWRWtVbmh4ZFVNejdxeE5hU21EcDdGdzFpMkFCajBVMGZSWlQ4dWJuVDRIRDhwQll6eENhTFRCTS1xX2YzWUxmeEw5Wmk2dw?oc=5",
+      "snippet": "Andes hantavirus on a cruise ship, 2026 CIDRAP",
+      "published": "Wed, 20 May 2026 07:00:00 GMT"
     },
     {
       "id": "9c75c1c5dbadce98",
@@ -541,17 +761,6 @@
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOc0tlcG9TaTlUUlBUR2dkRFI4U3JPejhXWkZRbEZhMzRVV1Q0NFE5bGtaWWpyUUx5UzFrdF9WbzdTamNINW1XNG1lQmNTNEkyMXlNT3ItcTJoRFlkRndJalNiZnJEbmtOWF95N0IzTUUtSGdFa24xWnZDUkVGSHZZT054U1VWOFlaOGpnaWlwdUx3SDNTVHFuV0YwbVlFTlpHNndiTkdlVWwyQQ?oc=5",
       "snippet": "How easily does the Andes hantavirus spread? What to know after cruise ship outbreak NBC News",
       "published": "Tue, 12 May 2026 07:00:00 GMT"
-    },
-    {
-      "id": "7f5918f3e3de41dc",
-      "kind": "media",
-      "tier": 2,
-      "confidence": "reported",
-      "source": "Google News: \"Andes hantavirus\" \"cruise ship\"",
-      "title": "Hantavirus - timeline - European Centre for Disease Prevention and Control (ECDC)",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNU1B2ZnNsYzNKQWZabVlTR3FxY1FvaEtiLXhoQm1XRVpXUmh1Zm4tc002RG9lYWRSRHgtaldIUUxhVmVhTFU4Ung4OWh1LXd3Z1RtMTFkdnJ2T0Q4RkFBTFFIaFlMOUkydlJkQjFRR1ppUjcwRzJGR3laN0dhTUdDS09EUHFMM3VlcFMwcWdFZVRoMk1FYXB6bzZVYXgtd2s?oc=5",
-      "snippet": "Hantavirus - timeline European Centre for Disease Prevention and Control (ECDC)",
-      "published": "Mon, 07 Dec 2026 09:53:51 GMT"
     },
     {
       "id": "0af12428925bf182",
@@ -620,17 +829,6 @@
       "published": "Mon, 20 Jul 2026 07:00:00 GMT"
     },
     {
-      "id": "bcc7283c3bdcaeb1",
-      "kind": "media",
-      "tier": 2,
-      "confidence": "reported",
-      "source": "Google News: \"Andes hantavirus\" \"cruise ship\"",
-      "title": "Human-to-human hantavirus spread confirmed on cruise ship - Medical Xpress",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9qN2FHSG4wendjaTZSTVhVcVVHc1pGZkY1VmVwam1yOGpBT3BkRDlGWTFzT3Vua18zVFhDdXRKb0dXQmIzSkZSbC1NWmxZdGdGTUFONnpESmJrN0dFRzhQYmlDUFNaU19CVE54dlAtdmNXZENPX2pfVmE3QWY?oc=5",
-      "snippet": "Human-to-human hantavirus spread confirmed on cruise ship Medical Xpress",
-      "published": "Fri, 13 Nov 2026 08:00:00 GMT"
-    },
-    {
       "id": "faf267a5b99bfba7",
       "kind": "media",
       "tier": 2,
@@ -640,6 +838,17 @@
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQRVpsMXJOSnRETzVJRUNiajlyMHpQWkVhVFpKZ1kwQ240bHlEMDd2anV4XzBRclI5Ti1yVXVCRWZ6V0JMdXNNZ0xrUGw1OVdtM1pINk80QVg3UmxQN0h4V2xWZ2l2NzlvUE5aZE4wemtUQTBzUk9RMzRoZnQtcWlXTlNJNGtEX08tYXlENWZtQS1OQWNhRWxlSkpNWm1yZ0ZDZDRWejZZSlBfaExJX00zYzBtX1ZkY2c3S0FMc1V1amdueWpEaE9lejZZVkFhZw?oc=5",
       "snippet": "New Mexico's Hantavirus Strain is Different From Cruise Ship Outbreak and Does Not Spread Between People UNM HSC Newsroom",
       "published": "Wed, 13 May 2026 07:00:00 GMT"
+    },
+    {
+      "id": "bcc7283c3bdcaeb1",
+      "kind": "media",
+      "tier": 2,
+      "confidence": "reported",
+      "source": "Google News: \"Andes hantavirus\" \"cruise ship\"",
+      "title": "Human-to-human hantavirus spread confirmed on cruise ship - Medical Xpress",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9qN2FHSG4wendjaTZSTVhVcVVHc1pGZkY1VmVwam1yOGpBT3BkRDlGWTFzT3Vua18zVFhDdXRKb0dXQmIzSkZSbC1NWmxZdGdGTUFONnpESmJrN0dFRzhQYmlDUFNaU19CVE54dlAtdmNXZENPX2pfVmE3QWY?oc=5",
+      "snippet": "Human-to-human hantavirus spread confirmed on cruise ship Medical Xpress",
+      "published": "Fri, 13 Nov 2026 08:00:00 GMT"
     },
     {
       "id": "4301af9f78bcc823",
@@ -730,6 +939,17 @@
       "published": "Tue, 02 Jun 2026 07:00:00 GMT"
     },
     {
+      "id": "c4624225516698ae",
+      "kind": "media",
+      "tier": 2,
+      "confidence": "reported",
+      "source": "Google News: \"hantavirus\" \"Tenerife\" \"MV Hondius\"",
+      "title": "No sign of larger hantavirus outbreak, says UN health agency - BBC",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1FdDhmUjR3MHN3bGx1TFRfdXpGLTlXMEQxc095amY5Wl9wZFo1RmRyVG5CR1FnVnh1aThUbHdkRU9HU0FoU3lkY3Y2andCNFBQVTlSb01jZnRtQQ?oc=5",
+      "snippet": "No sign of larger hantavirus outbreak, says UN health agency BBC",
+      "published": "Tue, 12 May 2026 07:00:00 GMT"
+    },
+    {
       "id": "3974fbf3cee45737",
       "kind": "media",
       "tier": 2,
@@ -750,17 +970,6 @@
       "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxObjBxQVRUZjJrd0ZuQm5Ca1QwMDQ1TDM4TExUcURNRmdWbnNLbE83cThJWnlJLXM5VFRGMW1sbzJIQ0tRSVUyS3pBMUZQbE9EMmJGa3owRFg5d1lFeHFDdEdoMzVoNFJSZTJ5Z2VHU3NmR2pwenBQVGVSS0duaHlXbk0xN1dwXzFPQW9ocDQ3ZDBUVktuS2hKNHdXamY0bGJ0a3RnR3lQaDhDVGRwNXNiWnZVM3lldTRZWGNOWEFzakp5TFBadmhCMmZubm1OTHRhbXlDYXMxTENrazZNYVAzZlJaeXRVVElNVVlSMkVPcFJURU05VTdHTDJ3?oc=5",
       "snippet": "Hantavirus: Spanish government pulls off political win with MV Hondius evacuation in Tenerife Le Monde.fr",
       "published": "Mon, 11 May 2026 07:00:00 GMT"
-    },
-    {
-      "id": "c4624225516698ae",
-      "kind": "media",
-      "tier": 2,
-      "confidence": "reported",
-      "source": "Google News: \"hantavirus\" \"Tenerife\" \"MV Hondius\"",
-      "title": "No sign of larger hantavirus outbreak, says UN health agency - BBC",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1FdDhmUjR3MHN3bGx1TFRfdXpGLTlXMEQxc095amY5Wl9wZFo1RmRyVG5CR1FnVnh1aThUbHdkRU9HU0FoU3lkY3Y2andCNFBQVTlSb01jZnRtQQ?oc=5",
-      "snippet": "No sign of larger hantavirus outbreak, says UN health agency BBC",
-      "published": "Tue, 12 May 2026 07:00:00 GMT"
     },
     {
       "id": "f78f346cfbc9b544",
@@ -818,14 +1027,14 @@
       "published": "Thu, 02 Jul 2026 07:00:00 GMT"
     },
     {
-      "id": "5730309e2f60f6ae",
+      "id": "a57d7352359afb98",
       "kind": "media",
       "tier": 2,
       "confidence": "reported",
       "source": "Google News: \"hantavirus\" \"Tenerife\" \"MV Hondius\"",
-      "title": "Hantavirus: How are countries responding to the cruise virus? - BBC",
+      "title": "How are countries responding to hantavirus? - BBC",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1BZVFHUG5DcXRqSUNEa3hxaW15N0RfVmhSM0ZUMGJjRWRnZkRodXhrOURNb2gtUHhUbWotOUVhR09OcTJ4ZjZQLUlZSndCM2t5ZTY0M0VHal94dw?oc=5",
-      "snippet": "Hantavirus: How are countries responding to the cruise virus? BBC",
+      "snippet": "How are countries responding to hantavirus? BBC",
       "published": "Wed, 13 May 2026 07:00:00 GMT"
     },
     {
@@ -1060,14 +1269,14 @@
       "published": "Thu, 07 May 2026 07:00:00 GMT"
     },
     {
-      "id": "86c040c6677b97cb",
+      "id": "82e828dd8afec02d",
       "kind": "media",
       "tier": 2,
       "confidence": "reported",
       "source": "Google News: \"hantavirus\" \"UKHSA\" \"cruise ship\"",
-      "title": "Hantavirus cruise ship outbreak - NaTHNac: travel health pro",
+      "title": "Hantavirus cruise ship outbreak - NaTHNaC - Travel Health Pro",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5NQVdtLXJMTDBlNmo3bjZ2YmViWVk4ODVxd095RS1laTNWM1UydXg4UFBpOTNvR2dWUk05cEJ4VVpVZUQ3bXl5al9iUldYTE9oMTFOdzRMV1JSNzMwOVpETE1LcXctZFBUenBGSEhWNGJCYjJ3Ync?oc=5",
-      "snippet": "Hantavirus cruise ship outbreak NaTHNac: travel health pro",
+      "snippet": "Hantavirus cruise ship outbreak NaTHNaC - Travel Health Pro",
       "published": "Fri, 22 May 2026 07:00:00 GMT"
     },
     {
@@ -1112,215 +1321,6 @@
       "title": "British passengers from hantavirus-hit cruise ship isolating in hospital - BBC",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB3RTd6dmVMcThJQlByNkFxSUVnVlZiakVDbm9TNWwwQUEzOV9uTW5zb0t5TnpKS01abDJ6ODNHaHUwZ0E1SG1NamQwNVhDWC1KZXIzMThtd25qZw?oc=5",
       "snippet": "British passengers from hantavirus-hit cruise ship isolating in hospital BBC",
-      "published": "Mon, 11 May 2026 07:00:00 GMT"
-    },
-    {
-      "id": "6d8b88a497a08a2b",
-      "kind": "media",
-      "tier": 2,
-      "confidence": "reported",
-      "source": "Google News: \"hantavirus\" \"UKHSA\" \"cruise ship\"",
-      "title": "UK sends rapid response team to remote island after hantavirus cruise ship outbreak - Yahoo News New Zealand",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB0azVmd0Zhc0dOMnVvMWxFWmhkSmRyd2NpeXcxSjJ0U05MbjczdExNVEl0cWNGOFJWMlJpMm42TUp5M0loejJiUG1sVTh5NndZaVdTcUpBYS03NkhLNUFLMHpKdF9zcWpuVkFVd0tfNVJPUmVHbENCNw?oc=5",
-      "snippet": "UK sends rapid response team to remote island after hantavirus cruise ship outbreak Yahoo News New Zealand",
-      "published": "Fri, 15 May 2026 07:00:00 GMT"
-    },
-    {
-      "id": "86057ca3338805cf",
-      "kind": "media",
-      "tier": 2,
-      "confidence": "reported",
-      "source": "Google News: \"hantavirus\" \"UKHSA\" \"cruise ship\"",
-      "title": "UKHSA issues new Thursday hantavirus update as Brits from virus-hit cruise ship return - The Mirror",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWVhTRHFuZGhvNU1jT1Y2d1pLcTRSVFJobk9WdWNDaUJEdnlqNEZYeXpDR3hHelB0ZmJUdU80MFcxSFd4dmdtMldvcjEzVEJCeDBkMFZsSjhNcUdQVkVjakliY2t3SEhOOVZBQzdaOE5IRkpwMVZZOUIyajRIbGRjNzVRUGRDWlJEQlMw0gGQAUFVX3lxTE81UnB5QlgtcXMxd0ZIcUl0T2E4dFVvZW9GUDlVUzZxak5uV1RpMlk3dFNoaXJScFM4QTVfRGFDdXFFLW96Zm1hbHNiRWtoVzYwcDBDb3cxZTE5RnpzVk9yRkhXbmJCWTBOd3EyUUdINHVhVFJJQW1xRlEwMEF3R0lFeF9mMTQ4NXdqcjcxOHJCcQ?oc=5",
-      "snippet": "UKHSA issues new Thursday hantavirus update as Brits from virus-hit cruise ship return The Mirror",
-      "published": "Thu, 07 May 2026 07:00:00 GMT"
-    },
-    {
-      "id": "d235c7531e652b15",
-      "kind": "media",
-      "tier": 2,
-      "confidence": "reported",
-      "source": "Google News: \"hantavirus\" \"UKHSA\" \"cruise ship\"",
-      "title": "Hantavirus cruise ship passengers enter isolation facility after evacuation to UK - The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPUDgxa1JJOWVlc0ZROGpGOEJ6cWRxLWwwbnlTeko5WXMxVC1pX3dxU0V0ZldRd09ZMFcyVjNaOHdtQ0dDNUg5LVJ3c0lFdWRBZnBRTlpqUGVNQlRsVDdxZExtc29CdU1kODZzQ0d0Y0RIaXByUElaei1HLUpHV19YRFo1Tm9za1RUMGY4SUVVeDM5QVYybWFoU0hObE5PYXEwS1BVbFJsLW1KWDRKMVBoQVVrNmpSQ3lvN3ZIVFBVbnNVaVhtRnVqV0Z3?oc=5",
-      "snippet": "Hantavirus cruise ship passengers enter isolation facility after evacuation to UK The Guardian",
-      "published": "Mon, 11 May 2026 07:00:00 GMT"
-    },
-    {
-      "id": "98f00bfb6422ca7e",
-      "kind": "media",
-      "tier": 2,
-      "confidence": "reported",
-      "source": "Google News: \"hantavirus\" \"UKHSA\" \"cruise ship\"",
-      "title": "Lab in a Bag: How we took diagnostics to the other side of the world during the hantavirus outbreak - GOV.UK blogs",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNQUZQY2NZYVdYZjA2U3ZEMHl0WURNcUhETi1nTmJNT21lYjV0S0JHMk9zYWNYRkpqRmJJcnR6Y2VCNUJQdUoxRUVUd0FyVnlVQkd6aU00em15TV82NzdiTDQ0R3ZWb3A4a3c4NF9ueklRNUdCU2ZrUWlIMnlUaU1vUzlzS3V3SUJrR2NYTHA5OWdVYU9wYW4xQ1NKelkyRmhCQ1h0NXh4YWx4Rmt6NC02clJaaWltR05nWURlSWw2Q1MwZHM4bkNwY3dDYW15dXJLX0E?oc=5",
-      "snippet": "Lab in a Bag: How we took diagnostics to the other side of the world during the hantavirus outbreak GOV.UK blogs",
-      "published": "Fri, 15 May 2026 07:00:00 GMT"
-    },
-    {
-      "id": "d242f2617320766b",
-      "kind": "media",
-      "tier": 2,
-      "confidence": "reported",
-      "source": "Google News: \"hantavirus\" \"UKHSA\" \"cruise ship\"",
-      "title": "Third British national has suspected hantavirus linked to cruise ship - The Independent",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNVk5HNHlEZjZUVy1oaTkxamVYcTRURURyOHpHaFl2dnkyakFzbEdIMXZoNUpSb0VMVWNCdTJCSkg2WDdhNW9zM2xNRk85dDRUYk8tNjRHSDBUZW1USUZwRTlSZElVWHR4QnpWU1VjSDBhcGM3ZGU1UzRkbWozandOZm03YlJXc0hqNnQydTVnUGlhV1I2SGJ3WVFmc2FIdkNMalcxdHhvMko0emR1VzhYYzdTNEhZS3djeUd6YVV5VHdQTmFZMkQxeWd0SnRSM0xJc1U1SlREMTJhSms?oc=5",
-      "snippet": "Third British national has suspected hantavirus linked to cruise ship The Independent",
-      "published": "Fri, 08 May 2026 07:00:00 GMT"
-    },
-    {
-      "id": "4459d861a133844a",
-      "kind": "media",
-      "tier": 2,
-      "confidence": "reported",
-      "source": "Google News: \"hantavirus\" \"UKHSA\" \"cruise ship\"",
-      "title": "People begin leaving hospital after hantavirus isolation - BBC",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5hZTlOeXN3TnZXM0N2MHY3ekV2T0JBb3VkSm1EX25PczV0azZlRm1CM3VkbXIwdWhmbTgxVWMtZ3p0T1JQRHVjNEcwaEF0djZuMEtMYnVDWmh2UQ?oc=5",
-      "snippet": "People begin leaving hospital after hantavirus isolation BBC",
-      "published": "Wed, 13 May 2026 07:00:00 GMT"
-    },
-    {
-      "id": "c3e5888b6dfc9abd",
-      "kind": "media",
-      "tier": 2,
-      "confidence": "reported",
-      "source": "Google News: \"hantavirus\" \"UKHSA\" \"cruise ship\"",
-      "title": "Great Britain: UKHSA update on the hantavirus cruise ship outbreak - The St Kitts Nevis Observer",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWkVnY3U3eTRWcE1KQmNRSUJqNEtQbHV6aDNpWWZ0Qm9pVFJxRjVoNWRLVUl2Z0pfekpmby1aWjNEX056YjF0TnlWc3ZZd2hBc1hjVWtLbC13b0NSMmFxdWs3QVN4UnZCVGswTngzMW1Xc3FYU0VYbkxhV1o1bUZDVFRPUElaX0kySjRnNWlaQkowaG41TGpFNWxCVjUwOTJQcHdKZGQ4T2VicENE?oc=5",
-      "snippet": "Great Britain: UKHSA update on the hantavirus cruise ship outbreak The St Kitts Nevis Observer",
-      "published": "Mon, 11 May 2026 07:00:00 GMT"
-    },
-    {
-      "id": "1182ad66890b1420",
-      "kind": "media",
-      "tier": 2,
-      "confidence": "reported",
-      "source": "Google News: \"hantavirus\" \"UKHSA\" \"cruise ship\"",
-      "title": "Ten more people to be flown to UK for hantavirus monitoring after cruise - BBC",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1lOElMTl9EU0VYNFNNYnRiTlNQWjB1Ujdxc0VCNVUtNXFpUzNmVTJLaE01WnpUWFNOTEVPSlRMdk05ZVN0UHFFWXQ2c2xKal9JcmRFT3FWSVZLUQ?oc=5",
-      "snippet": "Ten more people to be flown to UK for hantavirus monitoring after cruise BBC",
-      "published": "Tue, 12 May 2026 07:00:00 GMT"
-    },
-    {
-      "id": "884574539c93ac3f",
-      "kind": "media",
-      "tier": 2,
-      "confidence": "reported",
-      "source": "Google News: \"hantavirus\" \"UKHSA\" \"cruise ship\"",
-      "title": "Passengers begin evacuating from hantavirus-hit cruise ship - The Independent",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWmhqQlo4OFlHYWtDUWZQUnlyNEh1YVNfOXZKdWJSUTRhd0xOOVNWZVZmSGJ5VmZWcENZQlFsVm93TTdVZGxzWk5rWW9wazJ3bHlHYXU0R1AxY1djVzNabVc0Q2M4NWxVSktHeE1mYm42a0F3ZjN5MGRWY2NKcWJjc1pza0YyWXBkcDJYa3ZQWW83R2c?oc=5",
-      "snippet": "Passengers begin evacuating from hantavirus-hit cruise ship The Independent",
-      "published": "Sun, 10 May 2026 07:00:00 GMT"
-    },
-    {
-      "id": "b0b0db32a7b14011",
-      "kind": "media",
-      "tier": 2,
-      "confidence": "reported",
-      "source": "Google News: \"hantavirus\" \"UKHSA\" \"cruise ship\"",
-      "title": "British passengers on virus-hit cruise ship to isolate on Wirral - BBC",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE81TEhBTnRkNWl2TTFuUnltT21QQUVOdm03YVJobGZQeUE5MXZoempteThyT3NSQmoyLWE5eVZ2WUlrTVl2OEVPdjQ1MlJmNDFDQU80T0V6OUtfZw?oc=5",
-      "snippet": "British passengers on virus-hit cruise ship to isolate on Wirral BBC",
-      "published": "Sat, 09 May 2026 07:00:00 GMT"
-    },
-    {
-      "id": "6dc16ef52f197a5a",
-      "kind": "media",
-      "tier": 2,
-      "confidence": "reported",
-      "source": "Google News: \"hantavirus\" \"UKHSA\" \"cruise ship\"",
-      "title": "Third Briton has suspected rat virus - The Telegraph",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMmVGTUdnYUM3T2NFbGtwdzBFeThRMS10RzVVR2xqSU4zcjFKdWRDaGg3VWVLOXRuVXR1QUhWY1Joc0E0VUhLbnVDcDhwb2I1anc3Qzh2ODZZVlpwc2ttNERtNVk4U0Y3UG9vSzJHNGNBZy00NDdJd3dkR21ySkxKejhEb25jVmJOVUdyR1JZbDNLcXpxeWxnaldR?oc=5",
-      "snippet": "Third Briton has suspected rat virus The Telegraph",
-      "published": "Fri, 08 May 2026 07:00:00 GMT"
-    },
-    {
-      "id": "2b7036c248434270",
-      "kind": "media",
-      "tier": 2,
-      "confidence": "reported",
-      "source": "Google News: \"hantavirus\" \"UKHSA\" \"cruise ship\"",
-      "title": "Nine UK citizens exposed to hantavirus returning to Britain - Sky News",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQc3dEY19nZlY1dk1QcEFkS0FMWG1QTkZpV3B4UXFIQncxd3JKWDV5RzVYcHFoR3g4MERlU3JXWF9IU3F6N0JfS0FlQTVjNkxZakloaFU4emhxbVp5LVVCQ3A4XzBTMXpOakQySkh2VF9hRHhmRGx6b1FBNVNpbHdVbV82dDhwbExYNGNvWTNlNXQ1Q1pKY1ZfcQ?oc=5",
-      "snippet": "Nine UK citizens exposed to hantavirus returning to Britain Sky News",
-      "published": "Mon, 18 May 2026 07:00:00 GMT"
-    },
-    {
-      "id": "0bd6cb33c720811d",
-      "kind": "media",
-      "tier": 2,
-      "confidence": "reported",
-      "source": "Google News: \"hantavirus\" \"CDC\" \"Hondius\"",
-      "title": "Statement on Multi-Country Hantavirus Cluster Associated with Cruise Ship Travel - Home – Africa CDC",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQUFEMjZ6QXZtMzZhOUlBdDhmeFlVdWJfSnBqM0NKRzVQNjVReFJmaktScmtxZnZweE9QSmg4OV9TdTVPYl9fUThna0Q3alNnVmRxUDBaRnE5M204ZFdYa0RLdGtOUkNQcGhLZTVfUGs3S2lKX25KZVZEZkgwQmtRVFQ3dFFDellZRmd4NUlLQUJXWjFlQ0NaMEg3RFpZR05PTGU1dnZyNG85aVZQY0NrV0xURQ?oc=5",
-      "snippet": "Statement on Multi-Country Hantavirus Cluster Associated with Cruise Ship Travel Home – Africa CDC",
-      "published": "Wed, 06 May 2026 07:00:00 GMT"
-    },
-    {
-      "id": "f5bd6ea0607984c5",
-      "kind": "media",
-      "tier": 2,
-      "confidence": "reported",
-      "source": "Google News: \"hantavirus\" \"CDC\" \"Hondius\"",
-      "title": "Passengers from virus-hit cruise ship fly home as CDC says outbreak threat is low - NPR",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUmdXeFptRmNvOTk3Vnc0c2hONW5BZ29tdlZhZHdlWDBGdi0zcmV0bjRSdmM0ZG1PRXFkNGVLOW52TDg3QXp1SkJLTVAzUjgyZWZtNVNzRHZwZWR5MERKTXowWWRmOXIxdm9LSXFta3pUQnRWeE9iaUNDN1JpQ25ERFdrV0hCLWNvTHBVZUdDWEUtTWtpSlBZWmR3ZnN2cXJnaWJFLXdwU3M4Yms?oc=5",
-      "snippet": "Passengers from virus-hit cruise ship fly home as CDC says outbreak threat is low NPR",
-      "published": "Sat, 09 May 2026 07:00:00 GMT"
-    },
-    {
-      "id": "29b0b61d41e83317",
-      "kind": "media",
-      "tier": 2,
-      "confidence": "reported",
-      "source": "Google News: \"hantavirus\" \"CDC\" \"Hondius\"",
-      "title": "CDC and Florida at odds over hantavirus cruise ship passenger’s quarantine - NBC News",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNSUJoSmJidDdNUnpTbkdfT2ZkWjhFa3ZpSnZ0UDF5RDRCczRWWVVGQTRjTmJIR241SFRpeUlGWmRwYlBXMUFTLUd5d1BicTJmRElOWm5qWmxzNmJUOG12V3BfWnE3Y2hZWXhyeTFfSlBTNnlZY2hJOTNxZGtaRDJELTdtR056RG5pSWU1LThSRWpRNzR5RnhHM1ctLUFkdkJJLTR0aTNiQi1zQmFqckJldDZpTEtFaEZ4Nk9obU5R?oc=5",
-      "snippet": "CDC and Florida at odds over hantavirus cruise ship passenger’s quarantine NBC News",
-      "published": "Thu, 11 Jun 2026 07:00:00 GMT"
-    },
-    {
-      "id": "555fc48c82adca8c",
-      "kind": "media",
-      "tier": 2,
-      "confidence": "reported",
-      "source": "Google News: \"hantavirus\" \"CDC\" \"Hondius\"",
-      "title": "CDC Head of Hantavirus Response David Fitter is setting the story straight. \n\nIn a press conference, he said that the strain of hantavirus identified on the luxury cruise ship MV Hondius was very low risk of becoming a wider public health e",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNX05VVERlNXk2QXhONDE2RURmalVpb1lwX1d0VmhiQ0M4RlVnQWxvOE9nYnEwRjRNOUl1Q1BTR3Rnc2N3d2lkczRpTGt0UlNqSVRmVnpXSjlLN3B5RWhBWkRkbl9tcFREV2dsemxjTE5EcmdESGcxMTd4andrbEtiV0pPNnBEN3g0ZjJGWUNkNDFlMk5XckFhSmFuV0JLMjhMM1dBQkdzVFpFRjVtOEVuTnV4ejBVek5teHFxRkVmank1UXZRdm5qcnAzcXEwbE5tZTZlNWZnZVBtcXUzX3c?oc=5",
-      "snippet": "CDC Head of Hantavirus Response David Fitter is setting the story straight. In a press conference, he said that the strain of hantavirus identified on the luxury cruise ship MV Hondius was very low risk of becoming a wider public health emergency. #hantavirus #risk #cdc #cruise #facts Facebook",
-      "published": "Tue, 12 May 2026 07:00:00 GMT"
-    },
-    {
-      "id": "708acac613a4ff39",
-      "kind": "media",
-      "tier": 2,
-      "confidence": "reported",
-      "source": "Google News: \"hantavirus\" \"CDC\" \"Hondius\"",
-      "title": "The CDC said hantavirus outbreak is over - Deseret News",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOS3RaQnM5UlFReUNtME1EWWhDYndZUy1ITDllTVI3Wl9uS1U3U0lPTEZBVEdKRDR0eGQ2aDkxUjZqVXJwRWExaHR2TFFWMFAtNEczOFhRZ0FnTW1ZeHBqaVhGR2VONzYzTzJmY2dDZWRKZjl6YmRnTGhOWTd3czhja2ZOcmkzNmVHbEtKeEVqN2R1bFU5OUxJWWUyM3htZnJWM19IMA?oc=5",
-      "snippet": "The CDC said hantavirus outbreak is over Deseret News",
-      "published": "Wed, 24 Jun 2026 07:00:00 GMT"
-    },
-    {
-      "id": "db343d8e9d8a6e26",
-      "kind": "media",
-      "tier": 2,
-      "confidence": "reported",
-      "source": "Google News: \"hantavirus\" \"CDC\" \"Hondius\"",
-      "title": "Americans monitored for hantavirus after deadly MV Hondius cruise outbreak, CDC says - The Independent",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOcF93ZE8ySXRxQWRLak11d1dBTEhVN3lURWVPVzZwYVZCQTVWWWlFMFhCZ1UzUkZlcmcyRHdraTFVOUpjX2JxZFU3TS0teWdldDh4R2d5NF9ma09fWFlNZk5KYlE2TzFqblV0WWp3b3NiSkRRSll0alFaOVhiYWV4YW9Od2w3R0RnSTdzams1c0UwZ2l6ZUZHSHVnaUtFZEV4T0dwNw?oc=5",
-      "snippet": "Americans monitored for hantavirus after deadly MV Hondius cruise outbreak, CDC says The Independent",
-      "published": "Thu, 07 May 2026 07:00:00 GMT"
-    },
-    {
-      "id": "2e726b68f612ba38",
-      "kind": "media",
-      "tier": 2,
-      "confidence": "reported",
-      "source": "Google News: \"hantavirus\" \"CDC\" \"Hondius\"",
-      "title": "CDC messaging on hantavirus transmission may contradict science, Harvard professor says - MS NOW",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUXVrY09NM0pXRzNMUjBmUE16U3FSaTdPTU5CQVdwVmc3SGlzamp5SGJLZEpxaVJSRWlSdDBfaXBraGJpRlB5UkpTUmhmeEtXc3FxMWlob1hyVm8zZkpWUTJHaFB1b256M2J0WWFQVlFoZGttSmMyU3N1RUdBSkFGZ0hJeEJENU5uN3pLcC1ORUJmWldTTkZPMHJ0eXYyeGs?oc=5",
-      "snippet": "CDC messaging on hantavirus transmission may contradict science, Harvard professor says MS NOW",
       "published": "Mon, 11 May 2026 07:00:00 GMT"
     }
   ],
@@ -1491,17 +1491,6 @@
       "published": "Thu, 07 May 2026 07:00:00 GMT"
     },
     {
-      "id": "660c46f17814e6a8",
-      "kind": "academic",
-      "tier": 3,
-      "confidence": "expert-news",
-      "source": "BMJ News",
-      "title": "Medical news in brief: Antiviral drug for hantavirus, patient data concerns, rules on GP harassment, and other stories - The BMJ",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ob3NsOVpEa1ZicThDNmlzY1RSM3U1cjBBd2RsUTB3TzU5Ui1DUDBYQXdNTjFJX3V3c09rSnJkbXNBZnJ1MEoxOEFHSGhMNkh1cmppckV5anBlMjZjUnp3S0pqOHV1Nms?oc=5",
-      "snippet": "Medical news in brief: Antiviral drug for hantavirus, patient data concerns, rules on GP harassment, and other stories The BMJ",
-      "published": "Fri, 16 Oct 2026 19:15:23 GMT"
-    },
-    {
       "id": "62a0aa523a919eac",
       "kind": "academic",
       "tier": 3,
@@ -1546,6 +1535,17 @@
       "published": "Sun, 17 Dec 2017 19:39:56 GMT"
     },
     {
+      "id": "fd4df7c3cabb3395",
+      "kind": "academic",
+      "tier": 3,
+      "confidence": "expert-news",
+      "source": "BMJ News",
+      "title": "Hantavirus outbreak should reset WHO’s default approach to airborne risk - The BMJ",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBrQktnb3lKdVBQMC0xYXFDYXdTZkZsNFJOYWlxUjRNTC1IcXpUandCbTlfRnhMOTYyc00yaWNBUlJxY3p2MmFyMHNJa3Zud2Z4M0E?oc=5",
+      "snippet": "Hantavirus outbreak should reset WHO’s default approach to airborne risk The BMJ",
+      "published": "Tue, 12 May 2026 07:00:00 GMT"
+    },
+    {
       "id": "49eb86b62c47906d",
       "kind": "academic",
       "tier": 3,
@@ -1577,17 +1577,6 @@
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVnBIQ25IbkZUcUcwdGlJOHlVVVdsMmV5YVJPT1pYcmdQaFBaXzFQM2dyMHl4dmtBZXQ5WTQ2THhmQjhPdXNwZWFNMFJhM09sOWNLdXllb1hqSnRMZDdXSjhVNzlDaHpGQXYwUnJyNF94MjRlVVJEV1BTOGMwZk5MVVpPVVdGTnRxUU9yVXlVMDJOMW1SYVJJZll6VDk2aFVlMGdxNVZKTW92dw?oc=5",
       "snippet": "Why we shouldn't rule out airborne spread of hantavirus Scientific American",
       "published": "Wed, 13 May 2026 07:00:00 GMT"
-    },
-    {
-      "id": "ebd4f58b31dafe2b",
-      "kind": "academic",
-      "tier": 3,
-      "confidence": "expert-news",
-      "source": "Scientific American",
-      "title": "How scientists developed a hantavirus PCR test in a weekend - Scientific American",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPWmlvRUhYMVBwY0tNbVp4RnVXdTBjLTNWa1d5WENxYXQ1ZjFBSng5TDctVlNyalZsN3BhSFhyRGd2ems1N1NKdUxscng1LUlYS3RjZWRqU2NfbUIyWnRYLXpReGJEMk1oc3RaLTdFTVZsNDJvS2ZlUW1VNlRPdmZHWGUtckFNNE5iajU0d0piODROS2VmSDQxVDlWWTc5R0ttY0lncXNjbzlFVU9tQ3pwNkk4ejVIVjFhQS0zeVRnMHFMbzJaRXVYU2JNZmVhQTFITmZsel9sYVlIcW5wQWh2S2w4Zzg5eWs?oc=5",
-      "snippet": "How scientists developed a hantavirus PCR test in a weekend Scientific American",
-      "published": "Mon, 18 May 2026 07:00:00 GMT"
     },
     {
       "id": "a2e50470ca1832cd",
@@ -1632,6 +1621,17 @@
       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNemZjVEdRdjRwYkdNQnNrTm5aU2Rrbm9KUU80VC1LZFptbUpnNlMxZXdjbHd4STNVUktQMnA0SWwwUXNfb0dDTjJaODZvS1FXZHRqcGptMThEeWttOWtxXzh3SlRkUm1wdTRuYk5DNC1kd2xrS05Sb0I4T1JVbmZSX1ZhUmJKWnQySUt5aVhvRFRSRkhnbXZVNGZ3eVZaT3JELXlKWmUxckFvdHUyR1hrcmJ1YURVYllwQU1PNF9uNTVVSzBrTTgtRUl6QThhMEJTN09jRWM4Mkg?oc=5",
       "snippet": "Did a bird-watching visit to this Argentine landfill spark the cruise ship hantavirus outbreak? Experts raise doubts Scientific American",
       "published": "Thu, 14 May 2026 07:00:00 GMT"
+    },
+    {
+      "id": "ebd4f58b31dafe2b",
+      "kind": "academic",
+      "tier": 3,
+      "confidence": "expert-news",
+      "source": "Scientific American",
+      "title": "How scientists developed a hantavirus PCR test in a weekend - Scientific American",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPWmlvRUhYMVBwY0tNbVp4RnVXdTBjLTNWa1d5WENxYXQ1ZjFBSng5TDctVlNyalZsN3BhSFhyRGd2ems1N1NKdUxscng1LUlYS3RjZWRqU2NfbUIyWnRYLXpReGJEMk1oc3RaLTdFTVZsNDJvS2ZlUW1VNlRPdmZHWGUtckFNNE5iajU0d0piODROS2VmSDQxVDlWWTc5R0ttY0lncXNjbzlFVU9tQ3pwNkk4ejVIVjFhQS0zeVRnMHFMbzJaRXVYU2JNZmVhQTFITmZsel9sYVlIcW5wQWh2S2w4Zzg5eWs?oc=5",
+      "snippet": "How scientists developed a hantavirus PCR test in a weekend Scientific American",
+      "published": "Mon, 18 May 2026 07:00:00 GMT"
     },
     {
       "id": "84d0def06b738b56",
@@ -2294,15 +2294,15 @@
       "published": "Fri, 06 Nov 2026 08:00:00 GMT"
     },
     {
-      "id": "fd4df7c3cabb3395",
+      "id": "660c46f17814e6a8",
       "kind": "academic",
       "tier": 3,
       "confidence": "expert-news",
       "source": "BMJ News",
-      "title": "Hantavirus outbreak should reset WHO’s default approach to airborne risk - The BMJ",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBrQktnb3lKdVBQMC0xYXFDYXdTZkZsNFJOYWlxUjRNTC1IcXpUandCbTlfRnhMOTYyc00yaWNBUlJxY3p2MmFyMHNJa3Zud2Z4M0E?oc=5",
-      "snippet": "Hantavirus outbreak should reset WHO’s default approach to airborne risk The BMJ",
-      "published": "Tue, 12 May 2026 07:00:00 GMT"
+      "title": "Medical news in brief: Antiviral drug for hantavirus, patient data concerns, rules on GP harassment, and other stories - The BMJ",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ob3NsOVpEa1ZicThDNmlzY1RSM3U1cjBBd2RsUTB3TzU5Ui1DUDBYQXdNTjFJX3V3c09rSnJkbXNBZnJ1MEoxOEFHSGhMNkh1cmppckV5anBlMjZjUnp3S0pqOHV1Nms?oc=5",
+      "snippet": "Medical news in brief: Antiviral drug for hantavirus, patient data concerns, rules on GP harassment, and other stories The BMJ",
+      "published": "Fri, 16 Oct 2026 19:15:23 GMT"
     },
     {
       "id": "d6d6ecfba58342b2",
