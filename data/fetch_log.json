@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-30T19:17:14.096268+00:00",
-  "generated_at_jst": "2026-12-31 04:17 JST",
+  "generated_at": "2026-12-31T00:57:05.003148+00:00",
+  "generated_at_jst": "2026-12-31 09:57 JST",
   "status": "ok",
   "latest_items": [
     {
@@ -631,6 +631,17 @@
       "published": "Mon, 11 May 2026 07:00:00 GMT"
     },
     {
+      "id": "9bb85c42dd1387aa",
+      "kind": "media",
+      "tier": 2,
+      "confidence": "reported",
+      "source": "Google News: \"hantavirus\" \"cruise ship\" \"MV Hondius\"",
+      "title": "Cruise ship hit by hantavirus outbreak docks in Rotterdam - BBC",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9YNXdzUmhnNzhwYVBjODIxd1RFWkh6MDR1cVNSMHpqYWhPdEMyOXJBcGQxa2g0Uy1RQ1pOWGs4eWozSW14R1RGSzNiMVZlMEtaR2FUR3BIVHA3dw?oc=5",
+      "snippet": "Cruise ship hit by hantavirus outbreak docks in Rotterdam BBC",
+      "published": "Mon, 18 May 2026 07:00:00 GMT"
+    },
+    {
       "id": "1c51bc8d41cfc110",
       "kind": "media",
       "tier": 2,
@@ -651,17 +662,6 @@
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQi04eWE5bjBvQ1pUNEQwQ25tYjF4NG9nemQ1bXNhUWt4bVFzNHByR3JLSGw0cl8yYk5HSkV2T0x0RjhvcFphV19OYUczdjZoN01iblVjcGlVSjM2NS00d0owZWJnbnIwRGtoalU5NlhtcE54SklZWnlNUy1RSVJTbWM3R2NJaGplUWNUcU9TNEROZHNDa29UaWhNNVo0V09kWUg0?oc=5",
       "snippet": "How Industry Can Help Prevent the Next Cruise Ship Outbreak Think Global Health",
       "published": "Thu, 09 Jul 2026 07:00:00 GMT"
-    },
-    {
-      "id": "b8e03b890f318169",
-      "kind": "media",
-      "tier": 2,
-      "confidence": "reported",
-      "source": "Google News: \"hantavirus\" \"cruise ship\" \"MV Hondius\"",
-      "title": "Hantavirus Cruise Ship Outbreak: What We Know So Far - The Scientist",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQaWFvSkkyVV9IV2R0NEg3UGtkN1RlX1hJRURmaXZFa29UaEoxSDNGQzAtOG5aY1M5eDNfVGpOdDhWclRXZ296MjJJMFJITlFWTXk3NU9EZlNoMUdoNVd4MHg3WTRNNHkySXNiWVF2OXREa3hLUTdmZlNkdnVDVTNiR3p2ZGhZVGItalpmVW9zRHg?oc=5",
-      "snippet": "Hantavirus Cruise Ship Outbreak: What We Know So Far The Scientist",
-      "published": "Tue, 12 May 2026 07:00:00 GMT"
     },
     {
       "id": "4f73552bad5f3c96",
@@ -752,17 +752,6 @@
       "published": "Mon, 07 Dec 2026 09:53:51 GMT"
     },
     {
-      "id": "dfd12a6747624660",
-      "kind": "media",
-      "tier": 2,
-      "confidence": "reported",
-      "source": "Google News: \"Andes hantavirus\" \"cruise ship\"",
-      "title": "Andes hantavirus on a cruise ship, 2026 - CIDRAP",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOT1NEU2laM25sdWRRZFp1QVU5dG9RTXI0ZUUwMURaZlZUOC1WaGRIVERpQ2dwNFJYVDZBeTFxaU82dG4yOEphWWRfVFRHbmN5STF6RWlocUJ1N2tIckFWRWtVbmh4ZFVNejdxeE5hU21EcDdGdzFpMkFCajBVMGZSWlQ4dWJuVDRIRDhwQll6eENhTFRCTS1xX2YzWUxmeEw5Wmk2dw?oc=5",
-      "snippet": "Andes hantavirus on a cruise ship, 2026 CIDRAP",
-      "published": "Wed, 20 May 2026 07:00:00 GMT"
-    },
-    {
       "id": "0af12428925bf182",
       "kind": "media",
       "tier": 2,
@@ -772,6 +761,17 @@
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVkVuUFM0UXk3MFBzMW82WmJEX3JFVGVhRDVNbmtWQWEwVjNEcGxwbWtNdFAyRmh3ZUY3OVlzLWVkczV2OVlVSGc0T3c2SmlySGZWNEhKNFhlVWFoSW1uOGJzc19hWUhjWUdfeTFueWNoNW14Nm9ySk5qcmdncnRBcnAtajRPSnB4UGxxeVpreHRnelAzMUxVXzlDNGNGMS0xbDNhcllLVnh6LWtBa21WUHdkdV8?oc=5",
       "snippet": "U.S. citizens on hantavirus cruise ship monitored at Nebraska Medicine American Hospital Association",
       "published": "Fri, 10 Jul 2026 17:38:00 GMT"
+    },
+    {
+      "id": "dfd12a6747624660",
+      "kind": "media",
+      "tier": 2,
+      "confidence": "reported",
+      "source": "Google News: \"Andes hantavirus\" \"cruise ship\"",
+      "title": "Andes hantavirus on a cruise ship, 2026 - CIDRAP",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOT1NEU2laM25sdWRRZFp1QVU5dG9RTXI0ZUUwMURaZlZUOC1WaGRIVERpQ2dwNFJYVDZBeTFxaU82dG4yOEphWWRfVFRHbmN5STF6RWlocUJ1N2tIckFWRWtVbmh4ZFVNejdxeE5hU21EcDdGdzFpMkFCajBVMGZSWlQ4dWJuVDRIRDhwQll6eENhTFRCTS1xX2YzWUxmeEw5Wmk2dw?oc=5",
+      "snippet": "Andes hantavirus on a cruise ship, 2026 CIDRAP",
+      "published": "Wed, 20 May 2026 07:00:00 GMT"
     },
     {
       "id": "de2bd66fd162fed9",
@@ -1082,6 +1082,17 @@
       "published": "Sun, 17 May 2026 07:00:00 GMT"
     },
     {
+      "id": "bb553a06b81b656d",
+      "kind": "media",
+      "tier": 2,
+      "confidence": "reported",
+      "source": "Google News: \"hantavirus\" \"Tenerife\" \"MV Hondius\"",
+      "title": "Last six passengers leave Hantavirus-hit ship - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORk8tbnBjZWE0MFdVbmdqMk5zcFJoa3lfY0VHZWNLdDFyQmE3bkZ0SkFUYTZBUVJkaFFGVWVuSWk3ZVQwLThkZ3VveF9NSWE2LVBjSnpiMV8yU3FEM1ZPd2NmdkNLd2tkY2RURHBWYXFaM2RYM3EzUThnaC0xSDk1YkRydVhKQ2k1MXBtN3ZjNl9tV0Nu?oc=5",
+      "snippet": "Last six passengers leave Hantavirus-hit ship Reuters",
+      "published": "Mon, 11 May 2026 07:00:00 GMT"
+    },
+    {
       "id": "a57d7352359afb98",
       "kind": "media",
       "tier": 2,
@@ -1091,17 +1102,6 @@
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1BZVFHUG5DcXRqSUNEa3hxaW15N0RfVmhSM0ZUMGJjRWRnZkRodXhrOURNb2gtUHhUbWotOUVhR09OcTJ4ZjZQLUlZSndCM2t5ZTY0M0VHal94dw?oc=5",
       "snippet": "How are countries responding to hantavirus? BBC",
       "published": "Wed, 13 May 2026 07:00:00 GMT"
-    },
-    {
-      "id": "e879c7aa2dd99961",
-      "kind": "media",
-      "tier": 2,
-      "confidence": "reported",
-      "source": "Google News: \"hantavirus\" \"Tenerife\" \"MV Hondius\"",
-      "title": "Passenger Evacuated from Hantavirus-Hit Cruise Ship Tests Positive for Disease in Spain - People.com",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVERsblJVX3J6Rkc2cGgxQmxIZ2xMNGVaaFlvem5NMzBTYkdkWDlqd2V5cEVORXFlM3FCLWZwWnhuWHJ3d3hSaTVxc1hPLW13ZXFjR3pZOTY5emlreWlYMFlRb2xCMTFkRy1qSTh5OUxqaTV4c1dWazBHZEw0VzJseGVGZkc2ckgyOW5ZNk45VXdCTGozX2dIemhzNWFtNnpKMHdXVnVn?oc=5",
-      "snippet": "Passenger Evacuated from Hantavirus-Hit Cruise Ship Tests Positive for Disease in Spain People.com",
-      "published": "Tue, 26 May 2026 07:00:00 GMT"
     },
     {
       "id": "c861686f2835081e",
@@ -1148,17 +1148,6 @@
       "published": "Thu, 14 May 2026 07:00:00 GMT"
     },
     {
-      "id": "6c36edd22d31347e",
-      "kind": "media",
-      "tier": 2,
-      "confidence": "reported",
-      "source": "Google News: \"hantavirus\" \"RIVM\" \"Hondius\"",
-      "title": "Hondius passengers on 2nd, 3rd repatriation flights test negative for hantavirus - NL Times",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZTRuemFENXBnN0lDc0cxbG45RTBnZzNJVlBEeXdfMTAxSjU2R2lxMVlfNGZRNkpyVEtFNGZ1a1l5WWNxOE5vZmNDcWswUXdnbUlzcXZHN3l0WXZZRVdrN1VfeTNTV2w2U0czbFMzYVhSa0d3TEtYeGk4SlV4OG5VUWFCWVVIa3VWdjBrbldPVzN0cFhSUU5kODRra3E4SmhYRHN2ag?oc=5",
-      "snippet": "Hondius passengers on 2nd, 3rd repatriation flights test negative for hantavirus NL Times",
-      "published": "Thu, 14 May 2026 07:00:00 GMT"
-    },
-    {
       "id": "0668b03addcab165",
       "kind": "media",
       "tier": 2,
@@ -1168,6 +1157,17 @@
       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxORVpLaUEzSTEyUkdYMHJ2ZlQzQTdzeU9qR25rcGxXSE5xN25rd1d1UmxPOS05TXZwR0I1MVFEdHRMX1V0TWFBMXZLaUEzdU9NVmJlX1hCTE5mMnA3VkU5Y0hiSkhDb3ExcVBoNXczbm9OUUk0UjdZaWItRGFZWGZWajV1OFNVaXFCT3lwbV9BNGYySG1ySHVfR3Q1LUFJQktqYXNBUXRGckpSak1YSm5WTUdmbzVYY0padGVfX0VIT3VCMmxXdjlWY0xydFFxalV5U0VGTGlPYWhfdlBzOWc?oc=5",
       "snippet": "Evacuations planned as suspected hantavirus outbreak traps 150 on ship off Cape Verde Reuters",
       "published": "Mon, 04 May 2026 07:00:00 GMT"
+    },
+    {
+      "id": "6c36edd22d31347e",
+      "kind": "media",
+      "tier": 2,
+      "confidence": "reported",
+      "source": "Google News: \"hantavirus\" \"RIVM\" \"Hondius\"",
+      "title": "Hondius passengers on 2nd, 3rd repatriation flights test negative for hantavirus - NL Times",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZTRuemFENXBnN0lDc0cxbG45RTBnZzNJVlBEeXdfMTAxSjU2R2lxMVlfNGZRNkpyVEtFNGZ1a1l5WWNxOE5vZmNDcWswUXdnbUlzcXZHN3l0WXZZRVdrN1VfeTNTV2w2U0czbFMzYVhSa0d3TEtYeGk4SlV4OG5VUWFCWVVIa3VWdjBrbldPVzN0cFhSUU5kODRra3E4SmhYRHN2ag?oc=5",
+      "snippet": "Hondius passengers on 2nd, 3rd repatriation flights test negative for hantavirus NL Times",
+      "published": "Thu, 14 May 2026 07:00:00 GMT"
     },
     {
       "id": "e7b0b01f84aff17c",
@@ -1535,15 +1535,15 @@
       "published": "Sat, 20 Jan 2018 10:40:33 GMT"
     },
     {
-      "id": "a095bb127224ef57",
+      "id": "384a1c54e4320664",
       "kind": "academic",
       "tier": 3,
       "confidence": "expert-news",
       "source": "BMJ News",
-      "title": "Hantavirus cardiopulmonary syndrome - Etiology - BMJ Best Practice",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE41S3luXy01V0djdnFtazI2NjRlckotQWdRclNWOHhqdXdGR01WTFhNclA1Vkd6YkZQR05Ca2tSMHg4QzZwdF9BNkVkOFFsSDNmRDFoa2Y5elZ1ck9QTmw4cnVTc2NtZw?oc=5",
-      "snippet": "Hantavirus cardiopulmonary syndrome - Etiology BMJ Best Practice",
-      "published": "Sun, 17 Dec 2017 14:00:34 GMT"
+      "title": "Hantavirus cardiopulmonary syndrome - Emerging treatments - BMJ Best Practice",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5adVVvcUU0bTZ2aEpyblFMQUlMdzg5QkJYUjVoS2s2V0hRdmVZMlVTR2ZjQjBYbmlkTjR0STVvZWhpZjkwOVBqRTY2aUR2SWNMNUlRSFY4aDZHTVU0NUxzcm1FZDdaS1BT?oc=5",
+      "snippet": "Hantavirus cardiopulmonary syndrome - Emerging treatments BMJ Best Practice",
+      "published": "Mon, 22 Jan 2018 12:40:33 GMT"
     },
     {
       "id": "57e4a0fdfdcc6cbf",
@@ -1865,17 +1865,6 @@
       "published": "Tue, 22 Sep 2026 07:00:00 GMT"
     },
     {
-      "id": "66c04d5b878b81ee",
-      "kind": "academic",
-      "tier": 3,
-      "confidence": "expert-news",
-      "source": "CIDRAP",
-      "title": "Experimental hantavirus drug ships to Europe as US passengers offered home quarantine - CIDRAP",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSldZWjRqbTlpNkdBcTJTekhPYjBqYm11Rm1LaVVLYXM2X2xWNVZrY1FtVFR2cXgzWV83NFFfTW0zVjBmb1NHRlNKa3ZRejFGMG9IVjR5MTZ5ek1WdHJCR1JJS2l6cFJ3and0WWdOTWJ5WVFnaHU1aTQ2MjdRbWZGbHVVSTBiUjNYV0Y2V2FfdXI3QTVtM0ZmNHpWQUU1WGhMN2tzVDlFMGp2SVoxN213MDJ6ZkU3dEJs?oc=5",
-      "snippet": "Experimental hantavirus drug ships to Europe as US passengers offered home quarantine CIDRAP",
-      "published": "Fri, 29 May 2026 07:00:00 GMT"
-    },
-    {
       "id": "0464c77a76023ca6",
       "kind": "academic",
       "tier": 3,
@@ -1986,15 +1975,26 @@
       "published": "Tue, 19 May 2026 07:00:00 GMT"
     },
     {
-      "id": "b9dd8413e453ff20",
+      "id": "66c04d5b878b81ee",
       "kind": "academic",
       "tier": 3,
       "confidence": "expert-news",
       "source": "CIDRAP",
-      "title": "Quick takes: Hantavirus quarantine, new COVID postexposure antiviral, combo flu-COVID vaccine study - CIDRAP",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNSWMzYjFiQ1lIc3Z4Nk1FdmJQRW1kM0J2eGdyZUVRVEdzOFI4SW5pWDJDczFmSnNJa3BxR095NmhkM1BSZEVKZTVIeDNRenkzYWtZamFUb3RtaUdjWXVTc0RfeGtuUTZJRVFwRmtxZDZKMkZhUlctQkZacktWTE51RklNd042aktoaXpFZWJUazhET0Ffdk14eFd3bWZiMXZZZUpTdGxtN3pkZHRybHdMTlMtYThpczNoSUtoY0NvQy10VEY5?oc=5",
-      "snippet": "Quick takes: Hantavirus quarantine, new COVID postexposure antiviral, combo flu-COVID vaccine study CIDRAP",
-      "published": "Mon, 01 Jun 2026 07:00:00 GMT"
+      "title": "Experimental hantavirus drug ships to Europe as US passengers offered home quarantine - CIDRAP",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSldZWjRqbTlpNkdBcTJTekhPYjBqYm11Rm1LaVVLYXM2X2xWNVZrY1FtVFR2cXgzWV83NFFfTW0zVjBmb1NHRlNKa3ZRejFGMG9IVjR5MTZ5ek1WdHJCR1JJS2l6cFJ3and0WWdOTWJ5WVFnaHU1aTQ2MjdRbWZGbHVVSTBiUjNYV0Y2V2FfdXI3QTVtM0ZmNHpWQUU1WGhMN2tzVDlFMGp2SVoxN213MDJ6ZkU3dEJs?oc=5",
+      "snippet": "Experimental hantavirus drug ships to Europe as US passengers offered home quarantine CIDRAP",
+      "published": "Fri, 29 May 2026 07:00:00 GMT"
+    },
+    {
+      "id": "d75e3d6d61349c11",
+      "kind": "academic",
+      "tier": 3,
+      "confidence": "expert-news",
+      "source": "CIDRAP",
+      "title": "Canadian passenger now presumed positive for hantavirus - CIDRAP",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQ2M0alhtS2tPczBER2dHZ3JVRUEzb0diYkZGT1J4N29KWl8yZ19HWFJRZUtkemkxNk5abzYzSTAtNElQQUtDVGd3c21iUm1lNlBPUkEzeURtenlxTTZveEVFeHo1YXFicTB6cjFnNTJ2X09EdUVTWjJsbTkxZ0F3eXhoWmxVTF9wYVVFNEhRZDNRM1U?oc=5",
+      "snippet": "Canadian passenger now presumed positive for hantavirus CIDRAP",
+      "published": "Mon, 18 May 2026 07:00:00 GMT"
     },
     {
       "id": "0680d17ef4a4f637",
@@ -2327,15 +2327,26 @@
       "published": "Fri, 06 Nov 2026 08:00:00 GMT"
     },
     {
-      "id": "d75e3d6d61349c11",
+      "id": "a095bb127224ef57",
+      "kind": "academic",
+      "tier": 3,
+      "confidence": "expert-news",
+      "source": "BMJ News",
+      "title": "Hantavirus cardiopulmonary syndrome - Etiology - BMJ Best Practice",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE41S3luXy01V0djdnFtazI2NjRlckotQWdRclNWOHhqdXdGR01WTFhNclA1Vkd6YkZQR05Ca2tSMHg4QzZwdF9BNkVkOFFsSDNmRDFoa2Y5elZ1ck9QTmw4cnVTc2NtZw?oc=5",
+      "snippet": "Hantavirus cardiopulmonary syndrome - Etiology BMJ Best Practice",
+      "published": "Sun, 17 Dec 2017 14:00:34 GMT"
+    },
+    {
+      "id": "b9dd8413e453ff20",
       "kind": "academic",
       "tier": 3,
       "confidence": "expert-news",
       "source": "CIDRAP",
-      "title": "Canadian passenger now presumed positive for hantavirus - CIDRAP",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQ2M0alhtS2tPczBER2dHZ3JVRUEzb0diYkZGT1J4N29KWl8yZ19HWFJRZUtkemkxNk5abzYzSTAtNElQQUtDVGd3c21iUm1lNlBPUkEzeURtenlxTTZveEVFeHo1YXFicTB6cjFnNTJ2X09EdUVTWjJsbTkxZ0F3eXhoWmxVTF9wYVVFNEhRZDNRM1U?oc=5",
-      "snippet": "Canadian passenger now presumed positive for hantavirus CIDRAP",
-      "published": "Mon, 18 May 2026 07:00:00 GMT"
+      "title": "Quick takes: Hantavirus quarantine, new COVID postexposure antiviral, combo flu-COVID vaccine study - CIDRAP",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNSWMzYjFiQ1lIc3Z4Nk1FdmJQRW1kM0J2eGdyZUVRVEdzOFI4SW5pWDJDczFmSnNJa3BxR095NmhkM1BSZEVKZTVIeDNRenkzYWtZamFUb3RtaUdjWXVTc0RfeGtuUTZJRVFwRmtxZDZKMkZhUlctQkZacktWTE51RklNd042aktoaXpFZWJUazhET0Ffdk14eFd3bWZiMXZZZUpTdGxtN3pkZHRybHdMTlMtYThpczNoSUtoY0NvQy10VEY5?oc=5",
+      "snippet": "Quick takes: Hantavirus quarantine, new COVID postexposure antiviral, combo flu-COVID vaccine study CIDRAP",
+      "published": "Mon, 01 Jun 2026 07:00:00 GMT"
     },
     {
       "id": "accf79e3dbae9d04",
@@ -2633,17 +2644,6 @@
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNUk1UR3BjQUozQ3A4SXpWTEVNNW5QOVNZQks2WFRwZ0ppd2d1bWVLa0ZLUEF4WmplanJ5N0NJV1liVG1kUkdUQVJOQnZ4MDNyQU5ybG1kZ2xVOFlXQmZVU1RxUksyS082NGtZXzE0VzNrUHlmbVRBdWo2MnFKQ0dRdXlHZ3BqdDJZcUkwVjJYQ2Uwb1k?oc=5",
       "snippet": "What do you want to know about hantavirus? Scientific American",
       "published": "Mon, 18 May 2026 17:49:08 GMT"
-    },
-    {
-      "id": "bc1727a5cf56ea6c",
-      "kind": "academic",
-      "tier": 3,
-      "confidence": "expert-news",
-      "source": "Avian Flu Diary",
-      "title": "CDC Statement On Quarantine of Returning Passengers From the m/v Hondius - Avian Flu Diary",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE85MGVsVUtvU09SOE85czFubjVsQ0diTmtGUjdGVDFNM3RIUnVWdXpjdXYya2tiNWJzYkRRSEs5T2RFeGtteG1OSnc5NjNrZExuRTRGRUxRNkcxWUU3SWN0MW9IZFdMaW5KQ3ZleURVbzVxWUprWmI3N3pTVmJwWFE?oc=5",
-      "snippet": "CDC Statement On Quarantine of Returning Passengers From the m/v Hondius Avian Flu Diary",
-      "published": "Sat, 09 May 2026 07:00:00 GMT"
     }
   ],
   "notes": [
